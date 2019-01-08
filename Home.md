@@ -1,3 +1,5 @@
+## Update Log
+
 **【0.1.0】** Add particle effect, optimize paging function, optimize home page layout configuration, optimize the overall use of theme color
 
 **【0.0.4】** add card effect and optimize display effect of mobile terminal
