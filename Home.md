@@ -1,4 +1,4 @@
-## Update Log
+## 更新记录
 
 | Version | Content |
 | ------ | ------ |
