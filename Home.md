@@ -3,11 +3,11 @@
 | Version | Content |
 | ------ | ------ |
 | 0.3.0 | 添加时间轴页面和加密登录页 |
-| 0.2.1 | Removal prevents users from operating on the page |
-| 0.2.0 | 1. Optimize the project style; <br />2. Custom menu icon;<br />3. Optimize the comment function and increase the number of views;<br />4. Add back to top component;<br />5. Add article title and article information. |
-| 0.1.1 | Repair the document |
-| 0.1.0 | Add particle effect, optimize paging function, optimize home page layout configuration, optimize the overall use of theme color |
-| 0.0.4 | Add card effect and optimize display effect of mobile terminal |
-| 0.0.3 | Sort the classified data according to the latest time |
-| 0.0.2 | Generate usage documents and optimize project structure |
-| 0.0.1 | vuepress-theme-reco was born |
+| 0.2.1 | 删除可防止用户在页面上操作 |
+| 0.2.0 | 1.优化项目风格; <br />2.自定义菜单图标; <br />3.优化评论功能并增加观看次数; <br />4.添加回顶部组件; <br />5.添加文章标题和文章信息。 |
+| 0.1.1 | 修复文档 |
+| 0.1.0 | 添加粒子效果，优化分页功能，优化主页布局配置，优化主题颜色的整体使用 |
+| 0.0.4 | 添加卡片效果，优化移动终端的显示效果 |
+| 0.0.3 | 根据最新时间对分类数据进行排序 |
+| 0.0.2 | 生成使用文档并优化项目结构 |
+| 0.0.1 | vuepress-theme-reco诞生了 |
